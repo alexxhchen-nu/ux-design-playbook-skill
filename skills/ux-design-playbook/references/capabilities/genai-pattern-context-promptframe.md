@@ -4,11 +4,11 @@
 
 > Promptframe 并不是"让 AI 自己设计"，而是让我把我作为 UX 设计师的思考显性化，交给 AI 执行内容生成。在设计流程中，它位于：Wireframe（线框） → Promptframe → Prototype（原型）
 >
-> — NNGroup Topics，《Promptframes: Evolving the Wireframe for the Age of AI 为 AI 时代进化的线框图》（`promptframes-evolving-the-wireframe-for-the-age-of-ai-为-ai-时代进化的线框图--315886bc60ff8036ba46d2e9451ae199.md`，https://app.notion.com/p/315886bc60ff8036ba46d2e9451ae199）
+> — NNGroup Topics，《Promptframes: Evolving the Wireframe for the Age of AI 为 AI 时代进化的线框图》（转述）
 
 > 核心设计：将提示词（Prompt）预设在按钮中。点击后即可生成带上下文的问题或指令
 >
-> — AI-UX interactions，《Context bundling 上下文捆绑》（`context-bundling-上下文捆绑--1f8886bc60ff81a08226d931b3d64895.md`，https://app.notion.com/p/1f8886bc60ff81a08226d931b3d64895）
+> — AI-UX interactions，《Context bundling 上下文捆绑》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

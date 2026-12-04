@@ -4,7 +4,7 @@
 
 > 连接图形和概念所需的脑力越少，用户越容易理解图标。应追求“形式与概念”之间的最小映射。
 >
-> — Digital Icons That Work，《10 Principles for Effective Digital Icons 图标的10项有效原则》（`10-principles-for-effective-digital-icons-图标的10项有效原则--2ed886bc60ff8135b9e4e78da87c6bbf.md`，https://app.notion.com/p/2ed886bc60ff8135b9e4e78da87c6bbf）
+> — Digital Icons That Work，《10 Principles for Effective Digital Icons 图标的10项有效原则》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

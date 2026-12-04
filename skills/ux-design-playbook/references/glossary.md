@@ -1,4 +1,4 @@
-# Will's S Design Note — 全书共享关键术语词典 (GLOSSARY)
+# UX Design Playbook — 全书共享关键术语词典 (GLOSSARY)
 
 > 本词典汇总自 18 个产品设计、UX 研究、视觉系统与 AI 体验知识中心（共 16 个高频核心概念），统一全套能力卡的概念口径与常见误用边界。
 

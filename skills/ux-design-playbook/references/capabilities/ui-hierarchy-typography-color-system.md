@@ -4,15 +4,15 @@
 
 > 这时候，与其想办法让重要内容更醒目，不如把其他次要内容变得更淡一些。
 >
-> — Refactoring UI，《Emphasize by de-emphasizing 想要突出重点，先弱化次要内容》（`emphasize-by-de-emphasizing-想要突出重点-先弱化次要内容--226886bc60ff81bf97d8c7159b340719.md`，https://app.notion.com/p/226886bc60ff81bf97d8c7159b340719）
+> — Refactoring UI，《Emphasize by de-emphasizing 想要突出重点，先弱化次要内容》（转述）
 
 > 排版的优先级通常是：字重 → 尺寸 → 行距 → 字体；其中行高对可读性影响极大。
 >
-> — Sajid Code UI，《The 80% of UI Design - Typography UI 设计的 80% - 字体排版》（`the-80-of-ui-design-typography-ui-设计的-80-字体排版--f2c886bc60ff8326971f017c9994c30c.md`，https://app.notion.com/p/f2c886bc60ff8326971f017c9994c30c）
+> — Sajid Code UI，《The 80% of UI Design - Typography UI 设计的 80% - 字体排版》（转述）
 
 > 色彩角色类似数字填色画布中的数字，它们连接用户界面元素与其对应的颜色。
 >
-> — Google Material Design，《Color Roles 颜色角色》（`color-roles-颜色角色--1ff886bc60ff81d09840dcb462783fc3.md`，https://app.notion.com/p/1ff886bc60ff81d09840dcb462783fc3）
+> — Google Material Design，《Color Roles 颜色角色》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

@@ -4,15 +4,15 @@
 
 > 获取目标所需的时间是目标距离和大小的函数。目标越大、距离越近，用户指向并点击它的速度就越快。
 >
-> — Laws of UX 2.0，《Fitts’s Law 菲茨法则》（`fitts-s-law-菲茨法则--249886bc60ff806bb399ca0af1c496ec.md`，https://app.notion.com/p/249886bc60ff806bb399ca0af1c496ec）
+> — Laws of UX 2.0，《Fitts’s Law 菲茨法则》（转述）
 
 > 将相关功能分组，均匀分布在各个标签上。避免在一个标签中组合不相关的功能。目标是把几件事做得很好，而不是试图在一个应用中解决所有问题。
 >
-> — Apple Design，《导航设计 Navigation design for iOS （模式）》（`导航设计-navigation-design-for-ios-模式--20f886bc60ff81fea5a5c64baec37c27.md`，https://app.notion.com/p/20f886bc60ff81fea5a5c64baec37c27）
+> — Apple Design，《导航设计 Navigation design for iOS （模式）》（转述）
 
 > PACE是文本结构框架的撰写原则，包含 Purpose目的，Anticipation 预期，Context 语境，Empathy 同理心
 >
-> — Apple Design，《PACE 撰写文本的结构框架（指南）》（`pace-撰写文本的结构框架-指南--20f886bc60ff819db6c9ec2dae59794a.md`，https://app.notion.com/p/20f886bc60ff819db6c9ec2dae59794a）
+> — Apple Design，《PACE 撰写文本的结构框架（指南）》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

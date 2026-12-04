@@ -4,7 +4,7 @@
 
 > 不要选择同一行的字体来搭配使用，因为这样的组合效果不好。原因很简单：这些字体虽然看起来很像（比如都有相似的笔画粗细），但它们的基本结构却完全不同。
 >
-> — Google Fonts，《Pairing typefaces using the font matrix 字体匹配使用字体矩阵》（`pairing-typefaces-using-the-font-matrix-字体匹配使用字体矩阵--1f8886bc60ff81899f2bf65b9e4504f4.md`，https://app.notion.com/p/1f8886bc60ff81899f2bf65b9e4504f4）
+> — Google Fonts，《Pairing typefaces using the font matrix 字体匹配使用字体矩阵》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

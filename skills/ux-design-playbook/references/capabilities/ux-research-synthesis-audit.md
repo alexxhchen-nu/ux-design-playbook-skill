@@ -4,11 +4,11 @@
 
 > 用户在访谈中表达“我不太在意运费”，但实际操作中，会花大量时间比较运费和预计到货时间
 >
-> — NNGroup Topics，《User Interview 用户访谈》（`user-interview-用户访谈--2d6886bc60ff819cb9dadcc8305c3c35.md`，https://app.notion.com/p/2d6886bc60ff819cb9dadcc8305c3c35）
+> — NNGroup Topics，《User Interview 用户访谈》（转述）
 
 > Priority 0（P0）：最高优先级。代表若不修复该问题，产品将难以正常运作。比如用户无法完成任务或存在严重无障碍问题。
 >
-> — Google UX Design Professional Certificate，《Review: Analyze and synthesize the results of a usability study 复习：分析并整理可用性测试结果》（`review-analyze-and-synthesize-the-results-of-a-usability-study-复习-分析并整理可用性测试结果--2a6886bc60ff811d84e9c0d6c56d01db.md`，https://app.notion.com/p/2a6886bc60ff811d84e9c0d6c56d01db）
+> — Google UX Design Professional Certificate，《Review: Analyze and synthesize the results of a usability study 复习：分析并整理可用性测试结果》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

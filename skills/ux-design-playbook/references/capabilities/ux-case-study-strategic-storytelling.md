@@ -4,11 +4,11 @@
 
 > 你必须主动降低面试官的认知负担，把你的内容明确标记成对他们关切问题的答案。
 >
-> — Guide to a successful UX portfolio，《Part 3: Master the Strategic Mindset 学会像高级设计师那样思考》（`part-3-master-the-strategic-mindset-学会像高级设计师那样思考--466886bc60ff8272b2fe81fb4f853a59.md`，https://app.notion.com/p/466886bc60ff8272b2fe81fb4f853a59）
+> — Guide to a successful UX portfolio，《Part 3: Master the Strategic Mindset 学会像高级设计师那样思考》（转述）
 
 > 展示一个你刻意调整色彩对比度的界面，或者说明你如何专门为行动受限用户、或高认知负担用户简化流程。
 >
-> — Guide to a successful UX portfolio，《Part 4: Prove Impact Through Evidence 别只讲你做了什么，要证明你真的产生了结果》（`part-4-prove-impact-through-evidence-别只讲你做了什么-要证明你真的产生了结果--aae886bc60ff8249ab2d81189975063e.md`，https://app.notion.com/p/aae886bc60ff8249ab2d81189975063e）
+> — Guide to a successful UX portfolio，《Part 4: Prove Impact Through Evidence 别只讲你做了什么，要证明你真的产生了结果》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

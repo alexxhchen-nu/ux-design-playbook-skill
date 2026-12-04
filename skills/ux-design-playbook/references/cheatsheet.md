@@ -1,4 +1,4 @@
-# 决策规则速查 — Will's S Design Note — 产品设计、UX 研究与 AI 体验全栈方法论
+# 决策规则速查 — UX Design Playbook — 产品设计、UX 研究与 AI 体验全栈方法论
 
 | 能力 | 一句话规则 |
 |---|---|

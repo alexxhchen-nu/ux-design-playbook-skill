@@ -11,4 +11,4 @@ Copy `skills/ux-design-playbook/` to `~/.gemini/skills/` (or your agent's skills
 ## Topics
 AI trust UX, prompt/context patterns, AI PRDs, usability heuristics, UX research, benchmarking ROI, UI hierarchy and color, font pairing, icon audit, Fitts/navigation, experimentation, case-study storytelling.
 
-Note: attribution and licensing of quoted third-party material should be confirmed before reuse.
+Content is paraphrased and attributed by source title and author. Original articles belong to their authors.

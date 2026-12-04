@@ -4,11 +4,11 @@
 
 > 简单来说：找优秀的人→让他们试→有效的就加大投入。如果卡住了，就用这6步对照看看问题在哪。
 >
-> — THE DUOLINGO HANDBOOK，《The Green Machine 工作方法论 - 绿色引擎》（`the-green-machine-工作方法论-绿色引擎--397886bc60ff8333abbd81e3b2ae559a.md`，https://app.notion.com/p/397886bc60ff8333abbd81e3b2ae559a）
+> — THE DUOLINGO HANDBOOK，《The Green Machine 工作方法论 - 绿色引擎》（转述）
 
 > 通过在同一入口整合住宿与增值服务，用户不再需要额外搜索或依赖第三方渠道，提升了一站式体验的便捷性。
 >
-> — Airbnb Design，《Airbnb 2025 Summer Release》（`airbnb-2025-summer-release--258886bc60ff808f8ceecf510c98a47b.md`，https://app.notion.com/p/258886bc60ff808f8ceecf510c98a47b）
+> — Airbnb Design，《Airbnb 2025 Summer Release》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

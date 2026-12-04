@@ -4,11 +4,11 @@
 
 > 这就是“大模型 + 约束/工具 + 专用模块”最典型的价值：让大模型做入口和解释，让工具拿真实数据，让专用模块负责稳定判断。
 >
-> — AI Product Manager，《Choose “dedicated model” or “use a large model”. 选“专用模型”还是“用大模型”？》（`choose-dedicated-model-or-use-a-large-model-选-专用模型-还是-用大模型--c15886bc60ff825683520186a3bafd47.md`，https://app.notion.com/p/c15886bc60ff825683520186a3bafd47）
+> — AI Product Manager，《Choose “dedicated model” or “use a large model”. 选“专用模型”还是“用大模型”？》（转述）
 
 > 用例是很适合的工具，因为它能把“用户做什么、系统怎么回应、异常情况怎么办”串起来。产品经理要避免只写“支持搜索”“支持导出”这种粗颗粒度描述，开发团队需要的是可以落地实现和测试的行为定义。
 >
-> — AI Product Manager，《Reading: Product Definition Activities 阅读：产品定义活动》（`reading-product-definition-activities-阅读-产品定义活动--476886bc60ff8224992a81de54b15dc7.md`，https://app.notion.com/p/476886bc60ff8224992a81de54b15dc7）
+> — AI Product Manager，《Reading: Product Definition Activities 阅读：产品定义活动》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

@@ -4,11 +4,11 @@
 
 > 四个目标合起来，是为了让用户的信任和 AI 的真实水平对得上：它做对时用户敢用，它做错时用户能发现。行业里把这件事叫信任校准（Trust Calibration）。
 >
-> — Medium AIUX，《Design an AI agent: 12 clear steps and 6 topics. 设计 AI Agent，要想清楚的 12 个环节和 6 个议题》（`design-an-ai-agent-12-clear-steps-and-6-topics-设计-ai-agent-要想清楚的-12-个环节和-6-个议题--62a886bc60ff83ceb906811aee4fe051.md`，https://app.notion.com/p/62a886bc60ff83ceb906811aee4fe051）
+> — Medium AIUX，《Design an AI agent: 12 clear steps and 6 topics. 设计 AI Agent，要想清楚的 12 个环节和 6 个议题》（转述）
 
 > 来源要跟着它支持的那句话走，而不只是统一放在文章末尾；这样才能看清“哪段原文支持哪个结论”。
 >
-> — Shape of AI 2.0 / Governors，《Citations 来源标注》（`citations-来源标注--5b9886bc60ff8378b78d015acaff68e5.md`，https://app.notion.com/p/5b9886bc60ff8378b78d015acaff68e5）
+> — Shape of AI 2.0 / Governors，《Citations 来源标注》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

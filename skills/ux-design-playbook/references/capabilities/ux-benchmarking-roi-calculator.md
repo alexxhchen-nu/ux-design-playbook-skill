@@ -4,11 +4,11 @@
 
 > 设计一改完别急着测，用户往往排斥改变，因此如果改动较大，最好给用户一些适应期再测量。例如：每天使用的产品，等 2–3 周；使用频率低的产品，等 1 个月甚至更久
 >
-> — UX Metrics and ROI，《Benchmarking Steps 基准测试步骤》（`benchmarking-steps-基准测试步骤--272886bc60ff814b9e1ad3b5bd98fd11.md`，https://app.notion.com/p/272886bc60ff814b9e1ad3b5bd98fd11）
+> — UX Metrics and ROI，《Benchmarking Steps 基准测试步骤》（转述）
 
 > 计算 ROI 本质上是单位转换:你要把一个指标（比如完成一个任务平均用时）转换为另一个单位（比如节省的成本）。
 >
-> — UX Metrics and ROI，《How to calculate ROI 如何计算 ROI》（`how-to-calculate-roi-如何计算-roi--272886bc60ff8122ab63d039899e4433.md`，https://app.notion.com/p/272886bc60ff8122ab63d039899e4433）
+> — UX Metrics and ROI，《How to calculate ROI 如何计算 ROI》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 

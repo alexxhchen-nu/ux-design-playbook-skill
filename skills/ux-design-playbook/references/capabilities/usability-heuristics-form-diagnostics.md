@@ -4,11 +4,11 @@
 
 > 最好的错误提示是——让错误根本不会发生。
 >
-> — NNGroup Topics，《10 Usability Heuristics for User Interface Design Jakob Nielsen的10大可用性启发式原则》（`10-usability-heuristics-for-user-interface-design-jakob-nielsen的10大可用性启发式原则--211886bc60ff8007b5e2ef888786eabe.md`，https://app.notion.com/p/211886bc60ff8007b5e2ef888786eabe）
+> — NNGroup Topics，《10 Usability Heuristics for User Interface Design Jakob Nielsen的10大可用性启发式原则》（转述）
 
 > 表单错误的有效处理能够帮助用户快速恢复操作。优秀的错误设计需清晰标识问题，并让用户轻松定位和修正字段。
 >
-> — NNGroup Topics，《10 Design Guidelines for Reporting Errors in Forms 表单错误报告》（`10-design-guidelines-for-reporting-errors-in-forms-表单错误报告--1f8886bc60ff81c7bbe2fd25778b84f2.md`，https://app.notion.com/p/1f8886bc60ff81c7bbe2fd25778b84f2）
+> — NNGroup Topics，《10 Design Guidelines for Reporting Errors in Forms 表单错误报告》（转述）
 
 ## I — 方法论骨架 (Interpretation)
 
