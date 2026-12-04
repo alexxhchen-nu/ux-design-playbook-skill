@@ -19,7 +19,7 @@
 ## A1 — 应用示例 (Application Example)
 
 ### 示例 1：Blue Apron 促销页 Promptframe 与 Grammarly / Apple Mail 上下文捆绑
-- **类型与来源**: 原书转述案例（出自 `promptframes-evolving-the-wireframe-for-the-age-of-ai-为-ai-时代进化的线框图--315886bc60ff8036ba46d2e9451ae199.md` 与 `context-bundling-上下文捆绑--1f8886bc60ff81a08226d931b3d64895.md`）
+- **类型与来源**: 原书转述案例（出自 （原文章） 与 （原文章））
 - **问题/输入**:
   - 场景 A：为餐包订阅网站 Blue Apron 设计面向社区服务工作者（医护、急救人员）的促销落地页原型，需告别空洞营销口号测试真实转化反馈。
   - 场景 B：在邮件与文档编辑器（Grammarly / Apple Mail / Figma）中为不擅长写 Prompt 的用户增加文本润色能力。

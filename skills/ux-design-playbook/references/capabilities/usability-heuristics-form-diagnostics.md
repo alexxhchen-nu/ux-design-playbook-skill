@@ -19,7 +19,7 @@
 ## A1 — 应用示例 (Application Example)
 
 ### 示例 1：Gmail 防漏附件确认、Quicken 连续报错兜底与 BestBuy / Facebook 反例整改
-- **类型与来源**: 原书转述案例（出自 `10-design-guidelines-for-reporting-errors-in-forms-表单错误报告--1f8886bc60ff81c7bbe2fd25778b84f2.md` 与 `10-usability-heuristics-for-user-interface-design-jakob-nielsen的10大可用性启发式原则--211886bc60ff8007b5e2ef888786eabe.md`）
+- **类型与来源**: 原书转述案例（出自 （原文章） 与 （原文章））
 - **问题/输入**: 审查并修复一个高放弃率的多字段企业注册与资料提交表单——当前存在按键实时弹红字（类似 BestBuy）、报错原因折叠在右侧感叹号 Tooltip 内（类似 Facebook 注册页）、且用户连续提交失败后陷入死循环。
 - **方法论的使用**:
   1. **事前防错与轻量确认（启发式 #5 + 表单准则 #6）**：对格式有严格要求的日期/地区提供合理默认值与格式掩码；效仿 Gmail 附件缺失提醒，仅在关键遗漏且允许用户自主决定是否忽略继续时才谨慎使用简洁确认框，日常字段错误一律不用模态弹窗打断。

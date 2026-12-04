@@ -15,7 +15,7 @@
 ## A1 — 应用示例 (Application Example)
 
 ### 示例 1：“Ragstone”三类骨架鉴别与矩阵坐标选型实战
-- **类型与来源**: 原书例题（出自 `pairing-typefaces-using-the-font-matrix-字体匹配使用字体矩阵--1f8886bc60ff81899f2bf65b9e4504f4.md`）
+- **类型与来源**: 原书例题（出自 （原文章））
 - **问题/输入**: 设计师已选定可读性稳定的线性衬线字体 `Bitter` 作为长文阅读主字体，现需为其搭配一款无衬线标题/UI 字体，备选池包含 `Source Sans Pro`、`Helvetica`、`Outfit` 与 `Zilla Slab`。
 - **方法论的使用**:
   1. **用检验词 `"Ragstone"` 识别第一层 Skeleton 骨架列**：观察字母 `e / a / s` 的开口大小与字母 `o` 的轴线倾角——`Bitter` 与 `Source Sans Pro` 开口自然开放、略带手写微倾，同属第 1 列**灵动型（Dynamic）**；`Helvetica` 与 `Zilla Slab` 字怀紧凑封闭、`o` 严格垂直，属第 2 列**理性型（Rational）**；`Outfit` 以正圆画 `o/e/a/g`、简单直线画 `t`，属第 3 列**几何型（Geometric）**。

@@ -19,7 +19,7 @@
 ## A1 — 应用示例 (Application Example)
 
 ### 示例 1：电商结算“访谈+观察”纠偏、Pizza Garden 竞品矩阵与 Zia's Pizza 亲和图 P0 提炼
-- **类型与来源**: 原书转述案例与课程实操案例（出自 `user-interview-用户访谈--2d6886bc60ff819cb9dadcc8305c3c35.md`、`steps-to-conduct-a-competitive-audit-竞品调研的步骤--28b886bc60ff81a68a85fac7ea81fa22.md` 及 `review-analyze-and-synthesize-the-results-of-a-usability-study-复习-分析并整理可用性测试结果--2a6886bc60ff811d84e9c0d6c56d01db.md`）
+- **类型与来源**: 原书转述案例与课程实操案例（出自 （原文章）、（原文章） 及 （原文章））
 - **问题/输入**:
   - 发现期：排查电商网站结算转化率偏低的真因（不知是交互卡点还是支付信任障碍）。
   - 构思与测试期：餐饮订购产品（Pizza Garden / Zia's Pizza）需完成官网竞品调研，并把 5 名参与者的披萨定制可用性测试笔记整理成迭代排期单。
