@@ -1,0 +1,42 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "ab860d36e014959e80b7f312b6e77da5fdd91f02bc50827ea717880744a85ada",
+    "references/capabilities/ai-agent-trust-ux.md": "c141a08d4d17fe460addb0a52982c8cf16ca0c0d57a803d27877c0cc2b1442d4",
+    "references/capabilities/ai-pm-model-architecture-prd.md": "ff4cb5502f5c743549bb02dbe8fadb506662834dbb4ecbcd038dac1d25a1a292",
+    "references/capabilities/digital-icon-audit-principles.md": "727bf2c8c50c5d1aa5ebeff3bdcfdc6510621cbd88971c28b6094c952cba2bb9",
+    "references/capabilities/fitts-ergonomics-navigation-pace.md": "c8f1c6356da24bf371ee7f3b7f74664d756d426651741875799c0f3e5f995834",
+    "references/capabilities/genai-pattern-context-promptframe.md": "c23e3690db92527117bc6006b39e76c60108e1f17bf4e00fc80d38b7a2addf33",
+    "references/capabilities/product-experimentation-dual-value.md": "8d4aaf664fdda90a8f1b15cb152138d1d5ac08119920c652ff63737d058b50de",
+    "references/capabilities/typeface-pairing-font-matrix.md": "d1093d9d78069f85d554c52693e3290603a735d8794019ab4f489736cb2a04cd",
+    "references/capabilities/ui-hierarchy-typography-color-system.md": "0a8af1abf9cd5bc68ec23bc0312af1b92a67100204e259c0b40b95b4627c55b7",
+    "references/capabilities/usability-heuristics-form-diagnostics.md": "ba2f1d750632de8551baa17b04fbc7629ddf6f06a1ef32e879df9970c87826a7",
+    "references/capabilities/ux-benchmarking-roi-calculator.md": "26780652e485926389135c912ebb218b1dfb5c94e4a6f8065b6d7bc36337dbfb",
+    "references/capabilities/ux-case-study-strategic-storytelling.md": "9c2b1b928678058dcdabce54ae26b5f1cf334a310dde62e47aad6ca5324433e3",
+    "references/capabilities/ux-research-synthesis-audit.md": "3bd46bf2292cfa49b8b9e41252dbfe78b8bddc8b4b1411fa5feafe33588b418f",
+    "references/capability-index.md": "34d5142fd0a0f83f58a68db33b4bcd1780aedd5381611e7e97a6ff2b76bce364",
+    "references/cheatsheet.md": "ffc5cb2180619c64cdd54cfdc0a920a79ebd6569f0c73175e31538a6d22a3c70",
+    "references/glossary.md": "b70bcd581ed14f2d571f9e915fddd53d991fcd4043f36b179cf09d51b9816e1f",
+    "references/overview.md": "ba299f16d58cc2ebc2879caf283aeddac76b7c9c83ce73a80de8f519ee6e6c34"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.wills-design-note",
+  "bundle_sha256": "68bf09f64ea87b6186e3cba569aaf9ecea6a26c03277a1bced866a1e31f2eb36",
+  "variant": "single",
+  "run_id": "run-20261203-232505-7667dd",
+  "decision": {
+    "schema_version": 1,
+    "requested": "auto",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 7,
+    "capability_count": 12,
+    "reasons": [
+      "7 个能力通过晋级门，但触发验证阈值为 TBD-after-baseline 尚未启用；按 single-first 原则先推荐 single，拆分由使用证据驱动"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 7 个晋级 Skill，共 8 个可发现入口）",
+    "user_confirmed": false,
+    "preserve_strategy_on_update": true
+  }
+}
