@@ -3,7 +3,7 @@
 An agent skill that answers UX, product and AI-design questions in plain language, grounded in 12 distilled capability cards. It asks follow-up questions when inputs are missing.
 
 ## Install
-Copy `skills/wills-design-note/` to `~/.gemini/skills/` (or your agent's skills folder).
+Copy `skills/ux-design-playbook/` to `~/.gemini/skills/` (or your agent's skills folder).
 
 ## Example
 "Our signup form keeps getting filled in wrong" → the skill asks mobile or web, then gives inline-error and recovery advice with sources.

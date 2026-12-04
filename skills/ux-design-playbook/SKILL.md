@@ -1,11 +1,11 @@
 ---
-name: wills-design-note
+name: ux-design-playbook
 description: |
   产品设计、UX 用户研究、跨端设计系统与生成式 AI / Agent 交互全栈方法论技能库（源自 Will's S Design Note 2,667 篇双语笔记蒸馏）。 当用户需要设计 AI Agent 全链路交互与信任校准（12 环节 × 6 议题、行内引用 Citations）、在传统界面嵌入 Context Bundling 或编写 Promptframe 线框原型、进行专用模型 vs 大模型三层混合架构选型与量化异常路径 PRD 定义、执行 Jakob Nielsen 10 大可用性启发式与表单报错恢复走查、规划用户访谈 / 5 步竞品审计 / 亲和图 P0-P2 综合、核算 HEART 基准测试与商业 UX ROI 单位转换、重构战术级 UI 视觉层级（rem/em 字阶、反向弱化、Material 3 色彩角色）、使用 Kupferschmid 字体矩阵配对字体、审查数字图标 10 项原则、应用菲茨法则触控热区 / iOS Tab 导航 / Apple PACE 文案、用多邻国绿色引擎 6 步法推进实验与双价值拆解、或重构高级 UX 作品集技术权衡叙事时调用。 不用于纯视觉生图、虚构未验证用户数据、替代真实受试者统计实验、或让大模型直接无护栏裁决高风险金融医疗业务。 Triggers: AI Agent UX, Trust Calibration, Promptframe, Context Bundling, AI PM PRD, Usability Heuristics, Form Validation, Competitive Audit, Affinity Mapping, HEART, UX ROI, Refactoring UI, Material 3 Color Roles, Font Matrix, Digital Icons, Fitts Law, PACE, Green Machine, UX Portfolio Case Study.
 metadata:
   cangjie.generated-by: cangjie-tools v2.5.0
   cangjie.variant: single
-  cangjie.bundle-id: bundle.wills-design-note
+  cangjie.bundle-id: bundle.ux-design-playbook
   cangjie.capability-count: 12
   cangjie.entrypoint-count: 1
 ---

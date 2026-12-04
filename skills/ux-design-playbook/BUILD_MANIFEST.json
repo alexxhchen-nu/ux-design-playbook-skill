@@ -20,7 +20,7 @@
     "references/overview.md": "ba299f16d58cc2ebc2879caf283aeddac76b7c9c83ce73a80de8f519ee6e6c34"
   },
   "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
-  "bundle_id": "bundle.wills-design-note",
+  "bundle_id": "bundle.ux-design-playbook",
   "bundle_sha256": "68bf09f64ea87b6186e3cba569aaf9ecea6a26c03277a1bced866a1e31f2eb36",
   "variant": "single",
   "run_id": "run-20261203-232505-7667dd",
